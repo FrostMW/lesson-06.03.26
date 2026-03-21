@@ -1,6 +1,43 @@
 .center {
     text-align: center;
+    
 }
 .blue {
     color: blue;
+    font-size: x-large;
+}
+body {
+    font-family: sans-serif;
+    font-weight: 300;
+    line-height: 1.57;
+}
+.italic {
+    font-style: italic ;
+}
+.recept {
+    width: 60%;
+    margin: auto;
+}
+.yellow {
+    color: rgb(255, 153, 0);
+    font-size: larger;
+}
+.size {
+    font-size: large;
+}
+.x-large {
+    font-size: x-large;
+}
+.main-title {
+    /* color: white; */
+    height: 512px;
+    
+    background-color: bisque;
+    background-image: url(./assets/icons/61cc1ba5608b6.jpg);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-size: 48px;
+    letter-spacing: 5px;
 }
