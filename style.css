@@ -41,3 +41,9 @@ body {
     font-size: 48px;
     letter-spacing: 5px;
 }
+.grey {
+    background-color: rgb(221, 219, 219);
+}
+td{
+    padding: 7px;
+}
